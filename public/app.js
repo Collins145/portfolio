@@ -1370,7 +1370,7 @@ function Credits() {
       className:
         "fixed right-4 bottom-4 z-10 text-[13px] text-white max-lg:left-1/2 max-lg:right-auto max-lg:-translate-x-1/2 max-lg:text-center whitespace-nowrap pointer-events-auto",
     },
-    "Designed by ",
+    "Developed by ",
     h(
       "a",
       {
@@ -1382,6 +1382,7 @@ function Credits() {
       },
       "Collins Omondi",
     ),
+    " © " + new Date().getFullYear() + " | All rights reserved.",
   );
 }
 
